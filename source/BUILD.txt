@@ -1,0 +1,31 @@
+PhotoSim for EOS 6D 0.86 - source
+License: GNU GPL, version 2 or later. The sample photo is by
+DRJs Photography and is not covered by the GPL.
+
+THE MODULE
+photosim/   the Magic Lantern module (C). layout.h is written by ui_art.py.
+build.sh    builds PHOTOSIM.MO:  ./build.sh <magic lantern source tree>
+            Used: reticulatedpines/magiclantern_simplified, October 2026,
+            arm-none-eabi-gcc 13.2, python3-docutils.
+
+THE ARTWORK
+art/         the re-colored sample photos, the canisters and the chart colors
+ui_art.py    makes UI.BIN, FILM0-4.BIN and photosim/layout.h
+load_art.py  makes LOADn.BIN (argument: film number 0-4)
+scene6d.py   draws the loading animation
+common.py    shared helpers
+fsdither.c   gcc -O2 -shared -fPIC -o fsdither.so fsdither.c
+
+The scripts need Python 3 with numpy and Pillow, and the DejaVu fonts. They
+expect this folder at /tmp/w/src, art at /tmp/w/art, and an empty /tmp/w/out.
+Set PS6D_ROOT to use a place other than /tmp/w.
+
+CUSTOM FILM TABLES
+The module stores a film's own tone curve and color table from LOOK1-4.BIN,
+which are in the card zip. The camera wants these tables scrambled. The files
+hold them unscrambled, and the module has the camera's own firmware scramble
+them before they are stored. No key is in the module, the files or this
+source. photosim.c describes the file layout. The files were made by changing a color table from
+Canon's firmware. The tool and Canon's table are not included, and the GPL
+does not cover these files. Without them the module still works, with the
+Picture Style settings only.

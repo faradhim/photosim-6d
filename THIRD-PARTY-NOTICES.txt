@@ -1,0 +1,29 @@
+DRJS PhotoSim for EOS 6D - third-party notices
+==============================================
+
+Magic Lantern
+PhotoSim is a module for Magic Lantern and is built with its headers and
+build system. Magic Lantern is licensed under the GNU General Public License,
+version 2 or later. https://www.magiclantern.fm/
+Source tree used: https://github.com/reticulatedpines/magiclantern_simplified
+The license text is in the file LICENSE (LICENSE.txt in the card zip).
+
+Film files LOOK1.BIN to LOOK4.BIN (card zip only)
+Made by changing a color table from Canon's EOS 6D firmware. Not covered by
+the GPL. Canon has not approved them, and any rights in the original table
+remain Canon's.
+
+Sample photo (monument on a hill in autumn)
+Photo by DRJs Photography. Resized, and re-colored to preview each film.
+Not covered by the GPL.
+
+Fonts
+The lettering in the artwork is drawn from the DejaVu fonts.
+Bitstream Vera Fonts Copyright (c) 2003 Bitstream, Inc. DejaVu changes are in
+the public domain. Bitstream Vera is a trademark of Bitstream, Inc.
+
+Tools used to prepare the artwork (not included)
+colour-science (Colour Developers), BSD-3-Clause License.
+
+PhotoSim is not affiliated with or endorsed by Canon, the Magic Lantern
+project or any film manufacturer.
